@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>b24bc005-5b2f-4bb6-ae80-20d6fa1594b6</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>PR4_Shikhirin_4417.py</StartupFile>
+    <StartupFile>PR3_Shikhirin_4417.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -23,6 +23,7 @@
   <ItemGroup>
     <Compile Include="PR1_Shikhirin_4417.py" />
     <Compile Include="PR2_Shikhirin_4417.py" />
+    <Compile Include="PR3_Shikhirin_4417.py" />
     <Compile Include="PR4_Shikhirin_4417.py" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
